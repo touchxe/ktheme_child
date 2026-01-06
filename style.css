@@ -1,0 +1,47 @@
+/*
+Theme Name: K-Theme Starter Child
+Template: ktheme_starter 
+Theme URI: https://k-thememarket.co.kr/
+Author: Ktheme
+Author URI: https://k-thememarket.co.kr/
+Description: 케이테마의 차일드 테마입니다. 
+Version: 1.5.1
+Requires at least: 6.0
+Tested up to: 6.4
+Requires PHP: 7.4
+*/
+
+/* 공용요소 스타일 추가 */
+	
+
+@media (max-width: 575.98px) {
+
+}
+
+@media (max-width: 767.98px) {
+	
+}
+
+@media (min-width: 768px) {
+		
+}
+
+@media (min-width: 992px) {}
+
+@media (min-width: 1200px) {}
+
+@media (min-width: 1400px) {}
+
+
+/* sigle break point */
+
+@media (min-width: 576px) and (max-width: 767.98px) {}
+
+@media (min-width: 768px) and (max-width: 991.98px) {}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {}
+
+@media (min-width: 1200px) and (max-width: 1399.98px) {}
+
+/* Between breakpoints */
+

@@ -1,0 +1,39 @@
+# K-Theme Child Theme - .gitignore
+
+# WordPress
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+error_log
+debug.log
+
+# Temporary files
+*.tmp
+*~
+*.swp
+*.bak
+
+# OS specific
+desktop.ini
+.Spotlight-V100
+.Trashes
+
+# Dreamweaver 노트
+_notes/
+dwsync.xml
+
+# Build files (if any)
+*.min.css
+*.min.js
+*.map
+
+# Node (if used)
+node_modules/
